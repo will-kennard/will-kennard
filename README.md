@@ -1,7 +1,4 @@
-Marketing Strategy, Web & App Consultant. Long Time SEO!
-Founder of Strongly 🏋️‍♂️
-Startups, Tech, Weightlifting & Film geek 🤘
-Building with Next JS // Payload CMS // Swift 📱
+Building web with Next JS // Payload CMS and mobile iOS // Swift
 
 willkennard.com
 strongly.uk
