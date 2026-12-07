@@ -1,4 +1,3 @@
 Building web with Next JS // Payload CMS and mobile iOS // Swift
 
-willkennard.com
-strongly.uk
+Find me at [willkennard.com](https://wwww.willkennard.com)
